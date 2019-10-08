@@ -30,7 +30,7 @@ devtools::install_github("wguo-research/scCancer")
 
 ## Usage
 
-The vignette of `scCancer` can be found in the project [wiki](https://github.com/wguo-research/scCancer/wiki/scCancer-vignettes).
+The vignette of `scCancer` can be found in the project [wiki](https://github.com/wguo-research/scCancer/wiki/scCancer-vignettes) or vignette [page](http://lifeome.net/software/sccancer/scCancer-vignette.html).
 
 We also provide a [kidney cancer example data](http://lifeome.net/software/sccancer/KC-example.tar.gz), and here are the generated reports: 
 
