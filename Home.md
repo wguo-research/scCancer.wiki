@@ -40,4 +40,4 @@ Please use the following citation:
 
 ## License
 
-GPL-3   &copy; [G-Lab](http://lifeome.net/glab/jgu/), Tsinghua University](http://www.tsinghua.edu.cn)
+GPL-3   &copy; [G-Lab](http://lifeome.net/glab/jgu/), [Tsinghua University](http://www.tsinghua.edu.cn)
