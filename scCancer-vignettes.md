@@ -21,15 +21,17 @@ After these analyses, user-friendly graphic reports will be generated.
 # Getting started
 
 ## System Requirements
-* Memery:  >= 16G  (for a data with ~10000 cells)
+* Memery:  >= 32G  (for a data with ~10000 cells)
 * R version: >= 3.4.0 
 
 
 ## Installation
-Please install or update the package `devtools` by running `install.packages("devtools")` firstly. 
-
+Firstly, please install or update the package `devtools` by running 
+```R
+install.packages("devtools")
+```
 Then the `scCancer` can be installed via
-``` r
+```R
 library(devtools)
 devtools::install_github("wguo-research/scCancer")
 ```
