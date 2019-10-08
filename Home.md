@@ -14,12 +14,15 @@ After these analyses, user-friendly graphic reports will be generated.
 
 ## System Requirements
 
-* **Memery**:  >= 16G  (for a data with ~10000 cells)
+* **Memery**:  >= 32G  (for a data with ~10000 cells)
 * **R version**: >= 3.4.0 
 
 ## Installation
 
-Please install or update the package `devtools` by running `install.packages("devtools")` firstly. 
+Firstly, please install or update the package `devtools` by running 
+```R
+install.packages("devtools")
+```
 
 Then the `scCancer` can be installed via
 
@@ -32,7 +35,7 @@ devtools::install_github("wguo-research/scCancer")
 
 The vignette of `scCancer` can be found in the project [wiki](https://github.com/wguo-research/scCancer/wiki/scCancer-vignettes) or vignette [page](http://lifeome.net/software/sccancer/scCancer-vignette.html).
 
-We also provide a [kidney cancer example data](http://lifeome.net/software/sccancer/KC-example.tar.gz), and here are the generated reports: 
+We also provide an [example data](http://lifeome.net/software/sccancer/KC-example.tar.gz) of kidney cancer from 10X Genomics, and here are the generated reports: 
 
 * [`report-scStat.html`](http://lifeome.net/software/sccancer/KC-example-results/report-scStat.html)
 * [`report-scAnno.html`](http://lifeome.net/software/sccancer/KC-example-results/report-scAnno.html)
@@ -43,4 +46,4 @@ Please use the following citation:
 
 ## License
 
-GPL-3   &copy; [G-Lab](http://lifeome.net/glab/jgu/), [Tsinghua University](http://www.tsinghua.edu.cn)
+GPL-3
