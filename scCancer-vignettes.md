@@ -86,7 +86,7 @@ For other droplet-based platforms, the data folder can be prepared likewise.
 
 ## Quick start
 
-Here, we provide an [example data](http://lifeome.net/software/sccancer/KC-example.zip) of 
+Here, we provide an [example data](http://lifeome.net/software/sccancer/KC-example.tar.gz) of 
 kidney cancer from 10X Genomics. Users can download it and run following scripts 
 to understand the workflow of `scCancer`. And following are the links of generated HTML reports:
 
