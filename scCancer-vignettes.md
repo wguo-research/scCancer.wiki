@@ -99,6 +99,7 @@ The `scStatistics` mainly implements quality control for the expression matrix
 and return some suggested thresholds to filter cells and genes.
 
 Following is the example script to run the first step `scStatistics`.
+
 And using `help(runScStatistics)` can get more details about the arguments 
 of `runScStatistics` to realize personalized setting.
 
@@ -175,6 +176,7 @@ Besides, `scAnnotation` also performs some cancer-specific analyses:
 
 
 Following is the example script to run the second step `scAnnotation`. 
+
 And using `help(runScAnnotation)` can get more details about the arguments 
 of `runScAnnotation` to realize personalized setting.
 
