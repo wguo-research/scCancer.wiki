@@ -203,7 +203,7 @@ of `runScAnnotation` to realize personalized setting.
         savePath = savePath,
         authorName = authorName,
         sampleName = sampleName,
-        # geneSet.method = "GSVA"
+        geneSet.method = "average"   # "GSVA"
     )
 ```
 
