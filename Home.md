@@ -1,4 +1,4 @@
-# scCancer - Introduction
+# scCancer - Vignettes
 
 Molecular heterogeneities bring great challenges for cancer diagnosis and treatment. 
 Recent advance in single cell RNA-sequencing (scRNA-seq) technology make it possible to 
