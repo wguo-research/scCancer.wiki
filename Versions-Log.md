@@ -1,7 +1,7 @@
-## 1.0.0  (2019.10.07)
+### 1.0.0  (2019.10.07)
 * Implement main functions of `scStatistics` and `scAnnotation`.
 
-## 2.0.0  (2020.03.02)
+### 2.0.0  (2020.03.02)
 * Add `SoupX` ambient RNAs contamination analyses.
 * Add doublet scores estimation.
 * Add `UMAP` low-dimension visualization.
