@@ -453,6 +453,9 @@ In `runScAnnotation`, following arguments can determine detailed setting of this
 Following is the distribution of the estimated malignancy scores.
 ![malignancy scores](http://lifeome.net/software/sccancer/example-figures/malignScorePlot-1.png)
 
+<img src="http://lifeome.net/software/sccancer/example-figures/malignScorePlot-1.png" alt="malignancy" width="50%" align="center" />
+
+
 Following is the t-SNE plot colored by malignancy score (left) and type (right).
 ![maligncancy-tsne](http://lifeome.net/software/sccancer/example-figures/malignPointPlot-1.png)
 Following is a bar plot showing the relationship between cell cluster and cell malignancy type.
