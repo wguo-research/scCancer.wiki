@@ -13,3 +13,5 @@
 * Fix some bugs.
 
 ### 2.1.0  (2020.05.09)
+* Add `Harmony` and `LIGER` algorithms to `scCombination`.
+* Add `runSurvival` function.
