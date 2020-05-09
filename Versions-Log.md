@@ -11,3 +11,5 @@
 * Update to be compatible with multi-modal data.
 * Refine some details of reports.
 * Fix some bugs.
+
+### 2.1.0  (2020.05.09)
