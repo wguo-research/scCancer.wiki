@@ -2,12 +2,12 @@
 
 ### Tutorials
 
-1. [Introduction](http://lifeome.net/software/sccancer/scCancer-workflow.png)
-2. [Installation](http://lifeome.net/software/sccancer/scCancer-workflow.png)
-3. [Quick start](http://lifeome.net/software/sccancer/scCancer-workflow.png)
-4. [Step-by-step introduction]()
-5. [Other personalized settings]()
-6. [Session Information]()
+1. [Introduction](https://github.com/wguo-research/scCancer/wiki/1.-Introduction)
+2. [Installation](https://github.com/wguo-research/scCancer/wiki/2.-Installation)
+3. [Quick start](https://github.com/wguo-research/scCancer/wiki/3.-Quick-start)
+4. [Step-by-step introduction](https://github.com/wguo-research/scCancer/wiki/4.-Step-by-step-introduction)
+5. [Other personalized settings](https://github.com/wguo-research/scCancer/wiki/5.-Other-personalized-settings)
+6. [Session Information](https://github.com/wguo-research/scCancer/wiki/6.-Session-Information)
 
 
 ### Example reports
