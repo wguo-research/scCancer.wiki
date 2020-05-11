@@ -15,7 +15,7 @@
     * [`report-scStat.html`](http://lifeome.net/software/sccancer/KC-example-report-scStat.html)
     * [`report-scAnno.html`](http://lifeome.net/software/sccancer/KC-example-report-scAnno.html)
 
-* An example HTML report of `scCancer` multi-sample integration analyses.
+* An example HTML report of `scCancer` multi-sample integration analyses:
     * [`report-scAnnoComb.html`](http://lifeome.net/software/sccancer/KC123-report-scAnnoComb.html)
 
 
