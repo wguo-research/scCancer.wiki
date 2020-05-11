@@ -700,100 +700,106 @@ Here is the output of `sessionInfo()` on the system.
 
 ```
 R version 3.6.1 (2019-07-05)
-Platform: x86_64-pc-linux-gnu (64-bit)
+Platform: x86_64-conda_cos6-linux-gnu (64-bit)
 Running under: CentOS Linux 7 (Core)
 
 Matrix products: default
+BLAS/LAPACK: /home/glab/wguo/softwares/anaconda3/lib/R/lib/libRblas.so
 
 locale:
- [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C
- [3] LC_TIME=en_US.UTF-8        LC_COLLATE=en_US.UTF-8
- [5] LC_MONETARY=en_US.UTF-8    LC_MESSAGES=en_US.UTF-8
- [7] LC_PAPER=en_US.UTF-8       LC_NAME=C
- [9] LC_ADDRESS=C               LC_TELEPHONE=C
-[11] LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C
+ [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              
+ [3] LC_TIME=en_US.UTF-8        LC_COLLATE=en_US.UTF-8    
+ [5] LC_MONETARY=en_US.UTF-8    LC_MESSAGES=en_US.UTF-8   
+ [7] LC_PAPER=en_US.UTF-8       LC_NAME=C                 
+ [9] LC_ADDRESS=C               LC_TELEPHONE=C            
+[11] LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C       
 
 attached base packages:
-[1] stats     graphics  grDevices utils     datasets  methods   base
+[1] stats     graphics  grDevices utils     datasets  methods   base     
 
 other attached packages:
-[1] scCancer_2.0.0
+[1] scCancer_2.1.0
 
 loaded via a namespace (and not attached):
-  [1] sn_1.5-4                    plyr_1.8.5
-  [3] igraph_1.2.4.2              lazyeval_0.2.2
-  [5] GSEABase_1.48.0             splines_3.6.1
-  [7] BiocParallel_1.20.1         listenv_0.8.0
-  [9] GenomeInfoDb_1.22.0         ggplot2_3.2.1
- [11] TH.data_1.0-10              digest_0.6.23
- [13] htmltools_0.4.0             gdata_2.18.0
- [15] magrittr_1.5                memoise_1.1.0
- [17] cluster_2.1.0               ROCR_1.0-7
- [19] globals_0.12.5              annotate_1.64.0
- [21] matrixStats_0.55.0          RcppParallel_4.4.4
- [23] R.utils_2.9.2               sandwich_2.5-1
- [25] colorspace_1.4-1            blob_1.2.0
- [27] rappdirs_0.3.1              ggrepel_0.8.1
- [29] xfun_0.11                   dplyr_0.8.3
- [31] crayon_1.3.4                RCurl_1.95-4.12
- [33] jsonlite_1.6                graph_1.64.0
- [35] survival_3.1-8              zoo_1.8-7
- [37] ape_5.3                     glue_1.3.1
- [39] gtable_0.3.0                zlibbioc_1.32.0
- [41] XVector_0.26.0              leiden_0.3.2
- [43] DelayedArray_0.12.1         future.apply_1.4.0
- [45] SingleCellExperiment_1.8.0  BiocGenerics_0.32.0
- [47] scales_1.1.0                pheatmap_1.0.12
- [49] mvtnorm_1.0-12              DBI_1.1.0
- [51] bibtex_0.4.2.2              miniUI_0.1.1.1
- [53] Rcpp_1.0.3                  metap_1.3
- [55] plotrix_3.7-7               viridisLite_0.3.0
- [57] xtable_1.8-4                reticulate_1.14
- [59] bit_1.1-14                  rsvd_1.0.2
- [61] SDMTools_1.1-221.2          stats4_3.6.1
- [63] tsne_0.1-3                  GSVA_1.34.0
- [65] NNLM_0.4.3                  scds_1.2.0
- [67] htmlwidgets_1.5.1           httr_1.4.1
- [69] gplots_3.0.1.2              RColorBrewer_1.1-2
- [71] TFisher_0.2.0               Seurat_3.1.2
- [73] ica_1.0-2                   pkgconfig_2.0.3
- [75] XML_3.98-1.20               R.methodsS3_1.7.1
- [77] uwot_0.1.5                  tidyselect_1.0.0
- [79] rlang_0.4.4                 reshape2_1.4.3
- [81] later_1.0.0                 AnnotationDbi_1.48.0
- [83] munsell_0.5.0               tools_3.6.1
- [85] xgboost_0.90.0.2            RSQLite_2.1.5
- [87] ggridges_0.5.2              stringr_1.4.0
- [89] fastmap_1.0.1               npsurv_0.4-0
- [91] knitr_1.26                  bit64_0.9-7
- [93] fitdistrplus_1.0-14         caTools_1.18.0
- [95] purrr_0.3.3                 RANN_2.6.1
- [97] pbapply_1.4-2               future_1.16.0
- [99] nlme_3.1-143                mime_0.8
-[101] R.oo_1.23.0                 ggExtra_0.9
-[103] compiler_3.6.1              shinythemes_1.1.2
-[105] plotly_4.9.1                png_0.1-7
-[107] lsei_1.2-0                  tibble_2.1.3
-[109] geneplotter_1.64.0          stringi_1.4.5
-[111] lattice_0.20-38             Matrix_1.2-18
-[113] markdown_1.1                multtest_2.42.0
-[115] vctrs_0.2.2                 mutoss_0.1-12
-[117] pillar_1.4.3                lifecycle_0.1.0
-[119] Rdpack_0.11-1               lmtest_0.9-37
-[121] RcppAnnoy_0.0.14            data.table_1.12.8
-[123] cowplot_1.0.0               bitops_1.0-6
-[125] irlba_2.3.3                 gbRd_0.4-11
-[127] GenomicRanges_1.38.0        httpuv_1.5.2
-[129] R6_2.4.1                    promises_1.1.0
-[131] KernSmooth_2.23-16          gridExtra_2.3
-[133] IRanges_2.20.1              codetools_0.2-16
-[135] MASS_7.3-51.5               gtools_3.8.1
-[137] assertthat_0.2.1            SummarizedExperiment_1.16.1
-[139] sctransform_0.2.1           mnormt_1.5-5
-[141] multcomp_1.4-12             S4Vectors_0.24.1
-[143] GenomeInfoDbData_1.2.2      parallel_3.6.1
-[145] SoupX_1.0.1                 grid_3.6.1
-[147] tidyr_1.0.2                 Rtsne_0.15
-[149] pROC_1.15.3                 numDeriv_2016.8-1.1
-[151] Biobase_2.46.0              shiny_1.4.0
+  [1] readxl_1.3.1                snow_0.4-3                 
+  [3] backports_1.1.6             plyr_1.8.6                 
+  [5] igraph_1.2.5                lazyeval_0.2.2             
+  [7] GSEABase_1.48.0             splines_3.6.1              
+  [9] BiocParallel_1.20.1         listenv_0.8.0              
+ [11] GenomeInfoDb_1.22.1         ggplot2_3.3.0              
+ [13] digest_0.6.25               foreach_1.5.0              
+ [15] htmltools_0.4.0             memoise_1.1.0              
+ [17] magrittr_1.5                cluster_2.1.0              
+ [19] ROCR_1.0-11                 openxlsx_4.1.5             
+ [21] globals_0.12.5              annotate_1.64.0            
+ [23] matrixStats_0.56.0          colorspace_1.4-1           
+ [25] blob_1.2.1                  rappdirs_0.3.1             
+ [27] ggrepel_0.8.2               haven_2.2.0                
+ [29] xfun_0.13                   dplyr_0.8.5                
+ [31] crayon_1.3.4                RCurl_1.98-1.2             
+ [33] jsonlite_1.6.1              graph_1.64.0               
+ [35] survival_3.1-12             zoo_1.8-8                  
+ [37] iterators_1.0.12            ape_5.3                    
+ [39] glue_1.4.0                  survminer_0.4.6            
+ [41] gtable_0.3.0                zlibbioc_1.32.0            
+ [43] XVector_0.26.0              leiden_0.3.3               
+ [45] DelayedArray_0.12.3         liger_0.5.0.9000           
+ [47] car_3.0-7                   SingleCellExperiment_1.8.0 
+ [49] future.apply_1.5.0          BiocGenerics_0.32.0        
+ [51] abind_1.4-5                 scales_1.1.0               
+ [53] pheatmap_1.0.12             DBI_1.1.0                  
+ [55] rstatix_0.5.0               miniUI_0.1.1.1             
+ [57] Rcpp_1.0.4.6                viridisLite_0.3.0          
+ [59] xtable_1.8-4                riverplot_0.6              
+ [61] reticulate_1.15             foreign_0.8-75             
+ [63] bit_1.1-15.2                rsvd_1.0.3                 
+ [65] mclust_5.4.6                km.ci_0.5-2                
+ [67] NNLM_0.4.3                  stats4_3.6.1               
+ [69] tsne_0.1-3                  GSVA_1.34.0                
+ [71] scds_1.2.0                  htmlwidgets_1.5.1          
+ [73] httr_1.4.1                  FNN_1.1.3                  
+ [75] RColorBrewer_1.1-2          ellipsis_0.3.0             
+ [77] Seurat_3.1.5                ica_1.0-2                  
+ [79] pkgconfig_2.0.3             XML_3.99-0.3               
+ [81] uwot_0.1.8                  tidyselect_1.0.0           
+ [83] rlang_0.4.6                 reshape2_1.4.4             
+ [85] later_1.0.0                 AnnotationDbi_1.48.0       
+ [87] munsell_0.5.0               cellranger_1.1.0           
+ [89] tools_3.6.1                 xgboost_1.0.0.2            
+ [91] generics_0.0.2              RSQLite_2.2.0              
+ [93] broom_0.5.6                 ggridges_0.5.2             
+ [95] stringr_1.4.0               fastmap_1.0.1              
+ [97] npsurv_0.4-0.1              knitr_1.28                 
+ [99] bit64_0.9-7                 fitdistrplus_1.0-14        
+[101] zip_2.0.4                   survMisc_0.5.5             
+[103] purrr_0.3.4                 RANN_2.6.1                 
+[105] pbapply_1.4-2               future_1.17.0              
+[107] nlme_3.1-147                mime_0.9                   
+[109] ggExtra_0.9                 shinythemes_1.1.2          
+[111] compiler_3.6.1              plotly_4.9.2.1             
+[113] curl_4.3                    png_0.1-7                  
+[115] lsei_1.2-0.1                ggsignif_0.6.0             
+[117] geneplotter_1.64.0          tibble_3.0.1               
+[119] stringi_1.4.6               forcats_0.5.0              
+[121] lattice_0.20-41             Matrix_1.2-18              
+[123] markdown_1.1                KMsurv_0.1-5               
+[125] vctrs_0.2.4                 pillar_1.4.4               
+[127] lifecycle_0.2.0             lmtest_0.9-37              
+[129] RcppAnnoy_0.0.16            data.table_1.12.8          
+[131] cowplot_1.0.0               bitops_1.0-6               
+[133] irlba_2.3.3                 GenomicRanges_1.38.0       
+[135] httpuv_1.5.2                patchwork_1.0.0            
+[137] R6_2.4.1                    promises_1.1.0             
+[139] KernSmooth_2.23-17          gridExtra_2.3              
+[141] rio_0.5.16                  IRanges_2.20.2             
+[143] codetools_0.2-16            MASS_7.3-51.6              
+[145] assertthat_0.2.1            SummarizedExperiment_1.16.1
+[147] sctransform_0.2.1           GenomeInfoDbData_1.2.2     
+[149] S4Vectors_0.24.4            harmony_1.0                
+[151] parallel_3.6.1              doSNOW_1.0.18              
+[153] hms_0.5.3                   SoupX_1.0.1                
+[155] grid_3.6.1                  tidyr_1.0.3                
+[157] carData_3.0-3               Rtsne_0.15                 
+[159] ggpubr_0.3.0                pROC_1.16.2                
+[161] Biobase_2.46.0              shiny_1.4.0.2 
 ```
