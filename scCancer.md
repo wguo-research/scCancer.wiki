@@ -6,5 +6,3 @@
 ### 4. [Step-by-step introduction]()
 ### 5. [Other personalized settings]()
 ### 6. [Session Information]()
-
-<img src="http://lifeome.net/software/sccancer/scCancer-workflow.png" width="70%" alt="scCancer-workflow" align=center>
