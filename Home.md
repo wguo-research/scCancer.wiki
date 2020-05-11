@@ -291,7 +291,7 @@ comb.results <- runScCombination(
 ```
 
 
-Running the `scAnnotation` script will generate some files/folders as below:
+Running the `scCombination` script will generate some files/folders as below:
 
 1. **report-scAnnoComb.html** : A HTML report containing all results.
 2. **report-scAnnoComb.md** : A markdown report.
