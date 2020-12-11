@@ -21,3 +21,4 @@
 * Update to be compatible with `SoupX` v1.4.8.
 * Add the parameters `harmony.theta`, `harmony.lambda`, `harmony.sigma` to the `runScCombination` function.
 * Update some details of reports.
+* Make the installation easier.
