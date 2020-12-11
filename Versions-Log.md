@@ -20,5 +20,5 @@
 * Add `generate10Xdata` function, which can generate a 10X-like data folder based on expression matrix and gene information.
 * Update to be compatible with `SoupX` v1.4.8.
 * Add the parameters `harmony.theta`, `harmony.lambda`, `harmony.sigma` to the `runScCombination` function.
-* Update some details of reports.
 * Provide more detailed installation instruction.
+* Update some details of reports.
