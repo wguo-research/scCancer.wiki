@@ -1,5 +1,13 @@
-### 1.0.0  (2019.10.07)
-* Implement main functions of `scStatistics` and `scAnnotation`.
+### 2.2.0  (2020.12.10)
+* Add `generate10Xdata` function, which can generate a 10X-like data folder based on expression matrix and gene information.
+* Update to be compatible with `SoupX` v1.4.8.
+* Add the parameters `harmony.theta`, `harmony.lambda`, `harmony.sigma` to the `runScCombination` function.
+* Provide more detailed installation instruction.
+* Update some details of reports.
+
+### 2.1.0  (2020.05.09)
+* Add `Harmony` and `LIGER` algorithms to `scCombination`.
+* Add `runSurvival` function.
 
 ### 2.0.0  (2020.03.02)
 * Add `SoupX` ambient RNAs contamination analyses.
@@ -12,13 +20,5 @@
 * Refine some details of reports.
 * Fix some bugs.
 
-### 2.1.0  (2020.05.09)
-* Add `Harmony` and `LIGER` algorithms to `scCombination`.
-* Add `runSurvival` function.
-
-### 2.2.0  (2020.12.10)
-* Add `generate10Xdata` function, which can generate a 10X-like data folder based on expression matrix and gene information.
-* Update to be compatible with `SoupX` v1.4.8.
-* Add the parameters `harmony.theta`, `harmony.lambda`, `harmony.sigma` to the `runScCombination` function.
-* Provide more detailed installation instruction.
-* Update some details of reports.
+### 1.0.0  (2019.10.07)
+* Implement main functions of `scStatistics` and `scAnnotation`.
