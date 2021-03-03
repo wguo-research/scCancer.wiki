@@ -1,3 +1,7 @@
+### 2.2.1  (2020.03.02)
+* Update to be compatible with [`Seurat (v4.0.0)`](https://satijalab.org/seurat/articles/v4_changes).
+* Update some details of the help documentation.
+
 ### 2.2.0  (2020.12.10)
 * Add `generate10Xdata` function, which can generate a 10X-like data folder based on expression matrix and gene information.
 * Update to be compatible with `SoupX (v1.4.8)`.
